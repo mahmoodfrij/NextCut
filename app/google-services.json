@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "409644079916",
+    "project_id": "nextcut-b3a1f",
+    "storage_bucket": "nextcut-b3a1f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409644079916:android:e647ebb294e75e6fcd6a89",
+        "android_client_info": {
+          "package_name": "com.example.nextcut"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpKTCzFixXuuzq1c8I5POn1TpzV3D5-OE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
